@@ -173,7 +173,7 @@ See the [LICENSE](LICENSE) file for the applicable license terms.
 ---
 
 <p align="center">
-  Made with ❤️ by <strong>Shashank Tai</strong>
+  Made with ❤️ by <strong>Shashank </strong>
 </p>
 
 <p align="center">
